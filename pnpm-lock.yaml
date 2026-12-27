@@ -9,23 +9,23 @@ importers:
   .:
     dependencies:
       '@aparte/core':
-        specifier: 1.21.0
-        version: 1.21.0
+        specifier: 1.21.1
+        version: 1.21.1
       '@aparte/locales':
-        specifier: 1.21.0
-        version: 1.21.0(@aparte/core@1.21.0)
+        specifier: 1.21.1
+        version: 1.21.1(@aparte/core@1.21.1)
       '@aparte/plugin-cards':
-        specifier: 1.21.0
-        version: 1.21.0(@aparte/core@1.21.0)
+        specifier: 1.21.1
+        version: 1.21.1(@aparte/core@1.21.1)
       '@aparte/plugin-marked':
-        specifier: 1.21.0
-        version: 1.21.0(@aparte/core@1.21.0)(marked@18.0.6)
+        specifier: 1.21.1
+        version: 1.21.1(@aparte/core@1.21.1)(marked@18.0.6)
       '@aparte/plugin-shiki':
-        specifier: 1.21.0
-        version: 1.21.0(@aparte/core@1.21.0)(shiki@4.5.0)
+        specifier: 1.21.1
+        version: 1.21.1(@aparte/core@1.21.1)(shiki@4.5.0)
       '@aparte/runner-n8n':
-        specifier: 1.21.0
-        version: 1.21.0(@aparte/core@1.21.0)
+        specifier: 1.21.1
+        version: 1.21.1(@aparte/core@1.21.1)
       '@shikijs/langs':
         specifier: 4.5.0
         version: 4.5.0
@@ -60,12 +60,12 @@ importers:
 
 packages:
 
-  '@aparte/core@1.21.0':
-    resolution: {integrity: sha512-w26iCHQnkUroMLTBbAnc655Zij0sLWcGvP8lkiiVg8Vjx9oXAIZhFXEr8DSzJykERb8FDZr5mLXsOzhUc6LwbA==}
+  '@aparte/core@1.21.1':
+    resolution: {integrity: sha512-N1muXJIaf1PNg+9tSjEsuo8eeKL7znn0FG9AkvVlXLRo4wNSAJWpzz/5wuQ448++3o/V8O2YmT7z1aS3n2NKKw==}
     engines: {node: '>=18'}
 
-  '@aparte/engine@1.21.0':
-    resolution: {integrity: sha512-aYlqcdtP3Fg01BdujLKYspzxVYXCDFOF5OaAbLOjWawKLaw6h5WRxogju2g+4Y+/OSkSXJ62s1A1dap0O1lNvQ==}
+  '@aparte/engine@1.21.1':
+    resolution: {integrity: sha512-8K6b0Bl1m4KwkQjaRHon5M3NBVgSXbc9Bh9liLRZVvfXFqDWCTNGdx51sSkwn+bzSAk+rb74RyJVYaXeq6Ifig==}
     engines: {node: '>=18'}
     peerDependencies:
       '@aparte/core': '*'
@@ -73,37 +73,37 @@ packages:
       '@aparte/core':
         optional: true
 
-  '@aparte/locales@1.21.0':
-    resolution: {integrity: sha512-aRzaN82hDl5LwLJ7c/WC7Fc+OjXjCgc8+pgquMyG8MkXsLt1Ir2vclYz3LZJrOe5BuwRkrLebQC54bu0JzIuMQ==}
+  '@aparte/locales@1.21.1':
+    resolution: {integrity: sha512-pBWwkKv4DJiuSuN3HGKHLarEJwT9tQdPHkt3Rj3QY8cN1lLF/zLInHJ4hLB/PbcRmYUYYxATLjraYUuEiBtn7g==}
     engines: {node: '>=18'}
     peerDependencies:
-      '@aparte/core': '>=1.21.0 <2.0.0'
+      '@aparte/core': '>=1.21.1 <2.0.0'
 
-  '@aparte/plugin-cards@1.21.0':
-    resolution: {integrity: sha512-Y/RggMYF3a2avgTceJ4rlc4ZED2YKS0qKDsWAGRRyAIiFUeJQwSGnifUhFQIKtqlfVhOzwNLeepWFQSuXRPBRg==}
+  '@aparte/plugin-cards@1.21.1':
+    resolution: {integrity: sha512-eHEtXEp2PdCVRTj2FFyFIIrzoJCS5TAEtEMlt0a7WE1reHjXhRe96iKN2E2oalq1dUyzLudigwZamSlXS0hcKg==}
     engines: {node: '>=18'}
     peerDependencies:
-      '@aparte/core': '>=1.21.0 <2.0.0'
+      '@aparte/core': '>=1.21.1 <2.0.0'
 
-  '@aparte/plugin-marked@1.21.0':
-    resolution: {integrity: sha512-BuIgev/w977A3F5iBi5CMwiW7dgA2wPBePNIfNjxdJO1jJNDHmyq+lC7PunUc5Ph7e0iLaByRCp848xVmNSX/w==}
+  '@aparte/plugin-marked@1.21.1':
+    resolution: {integrity: sha512-Xu+qA9+++iJ/UVeiTjctiueWHxBWODuWOERZikQEUluAI4PqjLbhiB/hh482klASUhlSWync29ZdvND66oAOrA==}
     engines: {node: '>=18'}
     peerDependencies:
-      '@aparte/core': '>=1.21.0 <2.0.0'
+      '@aparte/core': '>=1.21.1 <2.0.0'
       marked: ^18.0.0
 
-  '@aparte/plugin-shiki@1.21.0':
-    resolution: {integrity: sha512-lzN2ApCZMg9RKZCxUXowQ5Z6RNz3Cq6HbMnkPTqgEAWkwVOMxYQwsU0c7mLRLUqhrVI/kqGYI/a5X8SVznkQdw==}
+  '@aparte/plugin-shiki@1.21.1':
+    resolution: {integrity: sha512-nQBfCTAMx9MaG6O+IB8S8rTdT6/YXhCOM2o7eJwEX7bjjTpiAT4RLOGYTXqSE+p8D4pdzN2LK7wLxrjwMp+PsQ==}
     engines: {node: '>=18'}
     peerDependencies:
-      '@aparte/core': '>=1.21.0 <2.0.0'
+      '@aparte/core': '>=1.21.1 <2.0.0'
       shiki: ^4.0.0
 
-  '@aparte/runner-n8n@1.21.0':
-    resolution: {integrity: sha512-0VN7Sc15TxldjoU4/AFH+oZvbvt5WUn+B9NTGU98uhWc31zHwuHJg/+7eRapmBSfAtMZBs9EfKrc9+d7GbAcrA==}
+  '@aparte/runner-n8n@1.21.1':
+    resolution: {integrity: sha512-gT2+zjqik19zZikirXLN14dWba1wQomMlCfgeTzMVBLv0SN3V9Jvpjqzv2CnnoZICI2T0rt3f3SkY6Q9v4rF3g==}
     engines: {node: '>=18'}
     peerDependencies:
-      '@aparte/core': '>=1.21.0 <2.0.0'
+      '@aparte/core': '>=1.21.1 <2.0.0'
 
   '@esbuild/aix-ppc64@0.21.5':
     resolution: {integrity: sha512-1SDgH6ZSPTlggy1yI6+Dbkiz8xzpHJEVAlF/AM1tHPLsf5STom9rwtjE4hKAF20FfXXNTFqEYXyJNWh1GiZedQ==}
@@ -1210,36 +1210,36 @@ packages:
 
 snapshots:
 
-  '@aparte/core@1.21.0':
+  '@aparte/core@1.21.1':
     dependencies:
-      '@aparte/engine': 1.21.0(@aparte/core@1.21.0)
+      '@aparte/engine': 1.21.1(@aparte/core@1.21.1)
 
-  '@aparte/engine@1.21.0(@aparte/core@1.21.0)':
+  '@aparte/engine@1.21.1(@aparte/core@1.21.1)':
     optionalDependencies:
-      '@aparte/core': 1.21.0
+      '@aparte/core': 1.21.1
 
-  '@aparte/locales@1.21.0(@aparte/core@1.21.0)':
+  '@aparte/locales@1.21.1(@aparte/core@1.21.1)':
     dependencies:
-      '@aparte/core': 1.21.0
+      '@aparte/core': 1.21.1
 
-  '@aparte/plugin-cards@1.21.0(@aparte/core@1.21.0)':
+  '@aparte/plugin-cards@1.21.1(@aparte/core@1.21.1)':
     dependencies:
-      '@aparte/core': 1.21.0
+      '@aparte/core': 1.21.1
 
-  '@aparte/plugin-marked@1.21.0(@aparte/core@1.21.0)(marked@18.0.6)':
+  '@aparte/plugin-marked@1.21.1(@aparte/core@1.21.1)(marked@18.0.6)':
     dependencies:
-      '@aparte/core': 1.21.0
+      '@aparte/core': 1.21.1
       marked: 18.0.6
       remend: 1.4.0
 
-  '@aparte/plugin-shiki@1.21.0(@aparte/core@1.21.0)(shiki@4.5.0)':
+  '@aparte/plugin-shiki@1.21.1(@aparte/core@1.21.1)(shiki@4.5.0)':
     dependencies:
-      '@aparte/core': 1.21.0
+      '@aparte/core': 1.21.1
       shiki: 4.5.0
 
-  '@aparte/runner-n8n@1.21.0(@aparte/core@1.21.0)':
+  '@aparte/runner-n8n@1.21.1(@aparte/core@1.21.1)':
     dependencies:
-      '@aparte/core': 1.21.0
+      '@aparte/core': 1.21.1
 
   '@esbuild/aix-ppc64@0.21.5':
     optional: true
